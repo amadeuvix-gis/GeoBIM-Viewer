@@ -1,0 +1,89 @@
+html, body, #viewDiv {
+  height: 100%; margin: 0; padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #1c1c1c;
+}
+
+/* Header */
+#header {
+  position: absolute; top:0; left:0; right:0;
+  height: 60px; background: #111;
+  color: #fff; display: flex; justify-content: space-between;
+  align-items: center; padding: 0 15px;
+  z-index: 130; box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+#header h1 { margin: 0; font-size: 1.3em; }
+#header h2 { margin: 0; font-size: 0.85em; font-weight: normal; color: #aaa; }
+#titleBlock { display: flex; flex-direction: column; align-items: flex-start; }
+
+/* Help Button */
+#btnHelp {
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%; width: 38px; height: 38px;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 1.3em; cursor: pointer;
+  transition: all 0.3s ease;
+}
+#btnHelp:hover { background: #1e90ff; }
+
+/* Floating Buttons */
+.floating-btn {
+  position: absolute; width: 50px; height: 50px;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: rgba(250,250,250,0.85); color: #000; cursor: pointer; font-size: 1.4em;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3); transition: all 0.2s ease-in-out;
+  z-index: 120;
+}
+.floating-btn:hover { background: #1e90ff; color: #fff; transform: scale(1.1); }
+
+#btnBookmarks { top: 70px; right: 10px; }
+#btnLayers { top: 130px; right: 10px; }
+#btnLegend { top: 190px; right: 10px; }
+#btnDaylight { top: 250px; right: 10px; }
+#btnMeasurement { top: 310px; right: 10px; }
+#btnElevation { top: 370px; right: 10px; }
+
+/* Panels */
+.side-panel {
+  width: 360px; height: 80%;
+  background: rgba(25,25,25,0.95);
+  position: absolute; top: 70px; right: -380px;
+  border-radius: 8px; overflow-y: auto;
+  transition: right 0.4s ease-in-out, opacity 0.4s ease, transform 0.4s ease;
+  padding: 15px; z-index: 110;
+  opacity: 0; transform: translateX(30px);
+}
+.side-panel.open { right: 70px; opacity: 1; transform: translateX(0); }
+
+/* Help Panel */
+#helpPanel h3 { margin-top:0; text-align:center; color:#1e90ff; }
+.help-item {
+  display:flex; flex-direction:column; align-items:center;
+  background:#2a2a2a; margin:10px 0; padding:10px; border-radius:8px;
+  transition: background 0.2s;
+}
+.help-item:hover { background:#333; }
+.help-icon { font-size:2em; margin-bottom:6px; }
+.help-desc { text-align:center; color:#ddd; font-size:0.9em; }
+
+/* About section */
+#aboutSection { margin-top:15px; padding:12px; border-top:1px solid #333; color:rgba(255,255,255,0.7); font-size:0.9em; text-align:center; }
+#aboutSection b { color:#1e90ff; }
+
+/* Bookmarks */
+.bookmark-item { display:flex; align-items:center; margin-bottom:8px; cursor:pointer; background:#333; padding:5px; border-radius:5px; }
+.bookmark-item:hover { background:#1e90ff; }
+.bookmark-item img { width:60px; height:40px; object-fit:cover; margin-right:8px; border-radius:3px; }
+.bookmark-item span { color:#fff; font-size:0.95em; }
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .side-panel { width: 80%; right:-85%; }
+  .floating-btn { width:40px; height:40px; font-size:1.2em; }
+  #btnBookmarks { top:60px; right:5px; }
+  #btnLayers { top:120px; }
+  #btnLegend { top:180px; }
+  #btnDaylight { top:240px; }
+  #btnMeasurement { top:300px; }
+  #btnElevation { top:360px; }
+}

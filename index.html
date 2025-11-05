@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D WebScene Viewer - Modern Dark Responsive</title>
+
+<link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/dark/main.css">
+<link rel="stylesheet" href="style.css">
+
+<script src="https://js.arcgis.com/4.34/"></script>
+</head>
+
+<body>
+<div id="viewDiv"></div>
+
+<!-- Header -->
+<div id="header">
+  <div id="titleBlock">
+    <h1>Idaho Falls - High Country</h1>
+    <h2>CONCEPT 3_10.16.25</h2>
+  </div>
+  <div id="btnHelp" title="Help">❔</div>
+</div>
+
+<!-- Floating Buttons -->
+<div id="btnBookmarks" class="floating-btn" title="Bookmarks">🔖</div>
+<div id="btnLayers" class="floating-btn" title="Layers">🗺️</div>
+<div id="btnLegend" class="floating-btn" title="Legend">📋</div>
+<div id="btnDaylight" class="floating-btn" title="Daylight">☀️</div>
+<div id="btnMeasurement" class="floating-btn" title="3D Measurement">📏</div>
+<div id="btnElevation" class="floating-btn" title="Elevation Profile">⛰️</div>
+
+<!-- Panels -->
+<div id="bookmarksPanel" class="side-panel"></div>
+<div id="layersPanel" class="side-panel"></div>
+<div id="legendPanel" class="side-panel"></div>
+<div id="daylightPanel" class="side-panel"></div>
+<div id="measurementPanel" class="side-panel"></div>
+<div id="elevationPanel" class="side-panel"></div>
+<div id="helpPanel" class="side-panel">
+  <h3>Help Guide</h3>
+  <div class="help-item"><div class="help-icon">🔖</div><div class="help-desc"><b>Bookmarks</b><br>Navigate between pre-defined camera views.</div></div>
+  <div class="help-item"><div class="help-icon">🗺️</div><div class="help-desc"><b>Layers</b><br>Show or hide scene layers and manage visibility.</div></div>
+  <div class="help-item"><div class="help-icon">📋</div><div class="help-desc"><b>Legend</b><br>Displays map symbology and meanings.</div></div>
+  <div class="help-item"><div class="help-icon">☀️</div><div class="help-desc"><b>Daylight</b><br>Adjust sunlight and shadow simulation.</div></div>
+  <div class="help-item"><div class="help-icon">📏</div><div class="help-desc"><b>Measurement</b><br>Measure 3D distances interactively.</div></div>
+  <div class="help-item"><div class="help-icon">⛰️</div><div class="help-desc"><b>Elevation Profile</b><br>Draw a path to view terrain elevation.</div></div>
+  <div id="aboutSection">
+    <p><b>GeoBIM Viewer</b><br>
+    Version 3.0 — Nov 2025<br>
+    Developed by <b>Luiz Amadeu Coutinho</b><br>
+    © TransformXD</p> 
+    <a href="https://transformxd.com/" target="_blank">TransformXD</a>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
